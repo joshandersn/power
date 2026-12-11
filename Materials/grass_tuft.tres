@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://b7k3grasstuftm"]
+
+[ext_resource type="Texture2D" uid="uid://b7k3grasstuft1" path="res://Assets/grass_tuft.png" id="1_tuft"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.4
+albedo_texture = ExtResource("1_tuft")
+cull_mode = 2
+billboard_mode = 2
+billboard_keep_scale = true
