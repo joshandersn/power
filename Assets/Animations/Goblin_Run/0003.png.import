@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://xwdhluo5nbne"
-path.s3tc="res://.godot/imported/0003.png-e14289248bd848d922c595ced170a2ea.s3tc.ctex"
-path.etc2="res://.godot/imported/0003.png-e14289248bd848d922c595ced170a2ea.etc2.ctex"
+path.bptc="res://.godot/imported/0003.png-e14289248bd848d922c595ced170a2ea.bptc.ctex"
+path.astc="res://.godot/imported/0003.png-e14289248bd848d922c595ced170a2ea.astc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -13,17 +13,17 @@ metadata={
 [deps]
 
 source_file="res://Assets/Animations/Goblin_Run/0003.png"
-dest_files=["res://.godot/imported/0003.png-e14289248bd848d922c595ced170a2ea.s3tc.ctex", "res://.godot/imported/0003.png-e14289248bd848d922c595ced170a2ea.etc2.ctex"]
+dest_files=["res://.godot/imported/0003.png-e14289248bd848d922c595ced170a2ea.bptc.ctex", "res://.godot/imported/0003.png-e14289248bd848d922c595ced170a2ea.astc.ctex"]
 
 [params]
 
 compress/mode=2
-compress/high_quality=false
+compress/high_quality=true
 compress/lossy_quality=0.7
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

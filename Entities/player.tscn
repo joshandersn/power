@@ -689,7 +689,7 @@ current = true
 
 [node name="Anim" type="AnimatedSprite3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.082428, 0)
-pixel_size = 0.0015
+pixel_size = 0.003
 billboard = 1
 shaded = true
 alpha_cut = 1
