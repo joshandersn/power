@@ -4,3 +4,4 @@
 
 [resource]
 default_font = ExtResource("1_ls2s4")
+HBoxContainer/constants/separation = 15

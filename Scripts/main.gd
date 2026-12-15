@@ -27,15 +27,20 @@ func _input(_event: InputEvent) -> void:
 			Game.update_ui.emit()
 
 	if Input.is_action_just_pressed("debug"):
-		load_scene(load("res://Scenes/EndingCutscene.tscn"))
+		pass
+		#load_scene(load("res://Scenes/EndingCutscene.tscn"))
 		#play_music(load("res://Sound/overworld_beat.mp3"))
 
 func stop_music() -> void:
 	$Music.stop()
 
-func play_music(music) -> void:
-	$Music.stream = music
-	$Music.play()
+func play_music(music: AudioStream, force_repeat: bool = false) -> void:
+	if force_repeat:
+		$Music.stream = music
+		$Music.play()
+	elif $Music.stream != music:
+		$Music.stream = music
+		$Music.play()
 
 func scan_level() -> void:
 	var e_count := 0

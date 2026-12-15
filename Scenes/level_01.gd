@@ -5,7 +5,7 @@ extends Node3D
 func _ready() -> void:
 	Game.scan_level.emit()
 	Game.check_level_objective.connect(proceed_level)
-	Game.play_music.emit(load("res://Sound/overworld.mp3"))
+	Game.play_music.emit(load("res://Sound/overworld.mp3"), true)
 	
 	await get_tree().create_timer(5).timeout
 	Game.push_dialog.emit("Honey you've got to power up both BIG LIGHTS!")
@@ -13,8 +13,6 @@ func _ready() -> void:
 	Game.look_at.emit($SocketArray, 3)
 	await get_tree().create_timer(3).timeout
 	Game.look_at.emit($SocketArray2, 3)
-	
-	
 	
 	if look_at_object:
 		await get_tree().create_timer(10).timeout
@@ -24,6 +22,7 @@ func _ready() -> void:
 @onready var goblin_gate = $GoblinGate
 
 var new_music_playing = false
+var game_won := false
 func proceed_level():
 	if Game.goblin_kills >= 1:
 		goblin_gate.set_collision_layer_value(5, false)
@@ -32,7 +31,8 @@ func proceed_level():
 		new_music_playing = true
 		Game.play_music.emit(load("res://Sound/overworld_beat.mp3"))
 	
-	if $SuperLight.active and $SuperLight2.active:
+	if $SuperLight.active and $SuperLight2.active and !game_won:
+		game_won = true
 		Game.stop_music.emit()
 		Game.push_dialog.emit("That's it! Those goblins should leave us alone now.")
 		await get_tree().create_timer(5).timeout

@@ -81,10 +81,10 @@ func _physics_process(delta: float) -> void:
 			if !is_stunned:
 				if velocity.length() > 0.8:
 					$Anim.play("Run")
-					$Anim.pixel_size = 0.0015
+					$Anim.pixel_size = 0.003
 				else:
 					$Anim.play("Idle")
-					$Anim.pixel_size = 0.0018
+					$Anim.pixel_size = 0.0036
 				
 		if direction:
 			velocity.x = direction.x * speed
