@@ -1,7 +1,7 @@
 extends Control
 
 func _ready() -> void:
-	$HBoxContainer.grab_focus()
+	$HBoxContainer/Play.grab_focus()
 	$OptionButton.selected = Game.difficulty
 
 func _on_play_pressed() -> void:
