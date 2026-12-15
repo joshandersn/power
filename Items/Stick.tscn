@@ -1,6 +1,6 @@
-[gd_scene load_steps=7 format=3 uid="uid://1so85f1c5jgt"]
+[gd_scene format=3 uid="uid://1so85f1c5jgt"]
 
-[ext_resource type="Script" path="res://Items/Stick.gd" id="1_gxk2x"]
+[ext_resource type="Script" uid="uid://r80efqepufx8" path="res://Items/Stick.gd" id="1_gxk2x"]
 [ext_resource type="AudioStream" uid="uid://cg0lsqk8q41wy" path="res://Sound/hit03.wav" id="2_w6dqi"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7vq06"]
@@ -17,33 +17,33 @@ albedo_color = Color(0.588102, 0.402869, 0.224073, 1)
 material = SubResource("StandardMaterial3D_bwlym")
 size = Vector3(0.94, 0.09, 0.09)
 
-[node name="Stick" type="RigidBody3D"]
+[node name="Stick" type="RigidBody3D" unique_id=869638687]
 collision_layer = 2
 collision_mask = 3
 contact_monitor = true
 max_contacts_reported = 1
 script = ExtResource("1_gxk2x")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1073349962]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.143158, 0)
 shape = SubResource("BoxShape3D_7vq06")
 
-[node name="Hitbox" type="Area3D" parent="."]
+[node name="Hitbox" type="Area3D" parent="." unique_id=248028647]
 collision_layer = 4
 collision_mask = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" unique_id=1307036179]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_bjrwf")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1816522195]
 mesh = SubResource("BoxMesh_thp75")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1154328053]
 transform = Transform3D(0.939424, -0.342758, 0, 0.342758, 0.939424, 0, 0, 0, 1, 0.238816, 0.168127, 0.00833917)
 mesh = SubResource("BoxMesh_thp75")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1502663410]
 stream = ExtResource("2_w6dqi")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,15 +1,15 @@
-[gd_scene load_steps=3 format=3 uid="uid://ydqtpgy5ffku"]
+[gd_scene format=3 uid="uid://ydqtpgy5ffku"]
 
-[ext_resource type="Script" path="res://Gadgets/spawner.gd" id="1_gpopy"]
+[ext_resource type="Script" uid="uid://bmvnhtgs7gfrn" path="res://Gadgets/spawner.gd" id="1_gpopy"]
 [ext_resource type="PackedScene" uid="uid://cfxt00yufajf8" path="res://Assets/HoleInTheGround.glb" id="2_0td7t"]
 
-[node name="Spawner" type="Node3D"]
+[node name="Spawner" type="Node3D" unique_id=1008209332]
 script = ExtResource("1_gpopy")
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=469942127]
 one_shot = true
 
-[node name="HoleInTheGround" parent="." instance=ExtResource("2_0td7t")]
+[node name="HoleInTheGround" parent="." unique_id=326707998 instance=ExtResource("2_0td7t")]
 transform = Transform3D(0.524095, 0, 0, 0, 0.524095, 0, 0, 0, 0.524095, -0.0221342, -0.233226, 0.0538514)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

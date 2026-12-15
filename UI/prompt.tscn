@@ -1,16 +1,16 @@
-[gd_scene load_steps=3 format=3 uid="uid://d0lqdjgfwko45"]
+[gd_scene format=3 uid="uid://d0lqdjgfwko45"]
 
-[ext_resource type="Script" path="res://UI/prompt.gd" id="1_34ggi"]
+[ext_resource type="Script" uid="uid://p0jslql0xwd7" path="res://UI/prompt.gd" id="1_34ggi"]
 [ext_resource type="Texture2D" uid="uid://btvk14vxncmjy" path="res://UI/Prompts/a_gamepad.png" id="2_buw4u"]
 
-[node name="Prompt" type="Control"]
+[node name="Prompt" type="Control" unique_id=1086931141]
 layout_mode = 3
 anchors_preset = 0
 offset_left = -227.0
 offset_bottom = 51.0
 script = ExtResource("1_34ggi")
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=275606733]
 layout_mode = 1
 offset_left = -316.0
 offset_top = 13.0
@@ -20,7 +20,7 @@ theme_override_font_sizes/font_size = 40
 text = "Prompt Text"
 horizontal_alignment = 2
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1586814493]
 layout_mode = 1
 offset_left = 142.0
 offset_top = 2.0
@@ -29,10 +29,10 @@ offset_bottom = 85.0
 texture = ExtResource("2_buw4u")
 expand_mode = 1
 
-[node name="Fade" type="Timer" parent="."]
+[node name="Fade" type="Timer" parent="." unique_id=1148091984]
 one_shot = true
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1779691505]
 one_shot = true
 
 [connection signal="timeout" from="Fade" to="." method="_on_fade_timeout"]

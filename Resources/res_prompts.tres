@@ -1,7 +1,6 @@
-[gd_resource type="Resource" script_class="res_prompt" load_steps=2 format=3 uid="uid://hk3j6bsxjndk"]
+[gd_resource type="Resource" script_class="res_prompt" format=3 uid="uid://hk3j6bsxjndk"]
 
-[ext_resource type="Script" path="res://Resources/res_prompt.gd" id="1_y2ow0"]
+[ext_resource type="Script" uid="uid://ct2r74cg3kfyo" path="res://Resources/res_prompt.gd" id="1_y2ow0"]
 
 [resource]
 script = ExtResource("1_y2ow0")
-message = ""

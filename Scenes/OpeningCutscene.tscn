@@ -1,6 +1,6 @@
-[gd_scene load_steps=9 format=3 uid="uid://djiv7dx1ho2l8"]
+[gd_scene format=3 uid="uid://djiv7dx1ho2l8"]
 
-[ext_resource type="Script" path="res://Scenes/opening_cutscene.gd" id="1_a4eyi"]
+[ext_resource type="Script" uid="uid://d4kouwyws3d1a" path="res://Scenes/opening_cutscene.gd" id="1_a4eyi"]
 [ext_resource type="Theme" uid="uid://nf6rb8ma3t81" path="res://Assets/theme.tres" id="1_eoks7"]
 [ext_resource type="Texture2D" uid="uid://cqtsrhq7xdgsp" path="res://Assets/Stills/IMG_8195.jpg" id="3_nm21t"]
 [ext_resource type="Texture2D" uid="uid://brw4ovo014r0q" path="res://Assets/Stills/houseInside.png" id="3_w6x83"]
@@ -160,11 +160,11 @@ tracks/6/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_6gssq"]
 _data = {
-"RESET": SubResource("Animation_37tae"),
-"opening_cutscene": SubResource("Animation_ofcm2")
+&"RESET": SubResource("Animation_37tae"),
+&"opening_cutscene": SubResource("Animation_ofcm2")
 }
 
-[node name="OpeningCutscene" type="Control"]
+[node name="OpeningCutscene" type="Control" unique_id=1280779431]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -174,7 +174,7 @@ grow_vertical = 2
 theme = ExtResource("1_eoks7")
 script = ExtResource("1_a4eyi")
 
-[node name="ColorRect2" type="ColorRect" parent="."]
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=498220298]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -187,7 +187,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="01" type="TextureRect" parent="."]
+[node name="01" type="TextureRect" parent="." unique_id=572840087]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -197,7 +197,7 @@ grow_vertical = 2
 texture = ExtResource("3_nm21t")
 expand_mode = 5
 
-[node name="02" type="TextureRect" parent="."]
+[node name="02" type="TextureRect" parent="." unique_id=1942240451]
 modulate = Color(0.301758, 0.301758, 0.301758, 0)
 layout_mode = 1
 anchors_preset = 15
@@ -210,7 +210,7 @@ grow_vertical = 2
 texture = ExtResource("3_w6x83")
 expand_mode = 5
 
-[node name="03" type="TextureRect" parent="."]
+[node name="03" type="TextureRect" parent="." unique_id=2021427160]
 modulate = Color(0.257839, 0.257839, 0.257839, 0)
 layout_mode = 1
 anchors_preset = 15
@@ -221,12 +221,10 @@ grow_vertical = 2
 texture = ExtResource("4_b2eu6")
 expand_mode = 5
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_6gssq")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=111470920]
+libraries/ = SubResource("AnimationLibrary_6gssq")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1508942925]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -237,7 +235,7 @@ grow_horizontal = 2
 grow_vertical = 0
 color = Color(0, 0, 0, 0)
 
-[node name="Label" type="Label" parent="ColorRect"]
+[node name="Label" type="Label" parent="ColorRect" unique_id=607354417]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -252,7 +250,7 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 50
 text = "Honey the power went out!"
 
-[node name="Paused" type="Label" parent="."]
+[node name="Paused" type="Label" parent="." unique_id=1024630890]
 visible = false
 layout_mode = 1
 anchors_preset = 8

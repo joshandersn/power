@@ -1,6 +1,6 @@
-[gd_scene load_steps=12 format=3 uid="uid://dpqd7qs18dur5"]
+[gd_scene format=3 uid="uid://dpqd7qs18dur5"]
 
-[ext_resource type="Script" path="res://Gadgets/socket.gd" id="1_y2hsj"]
+[ext_resource type="Script" uid="uid://csdxmxnik3muk" path="res://Gadgets/socket.gd" id="1_y2hsj"]
 [ext_resource type="PackedScene" uid="uid://3emifvye52al" path="res://Assets/Battery_Hub.glb" id="2_vmy85"]
 [ext_resource type="PackedScene" uid="uid://ynijdp07yp2x" path="res://Assets/Socket.glb" id="3_jp1bg"]
 [ext_resource type="PackedScene" uid="uid://biu2aq3ps1eq1" path="res://Gadgets/statusLight.tscn" id="4_hpqxn"]
@@ -19,61 +19,61 @@ size = Vector3(2.35046, 1.64343, 1.73071)
 
 [sub_resource type="QuadMesh" id="QuadMesh_rofu7"]
 
-[node name="Socket" type="Area3D" groups=["Socket"]]
+[node name="Socket" type="Area3D" unique_id=1727186804 groups=["Socket"]]
 collision_layer = 2
 collision_mask = 2
 priority = 1
 script = ExtResource("1_y2hsj")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2063642497]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=948236989]
 transform = Transform3D(1, -2.91897e-07, 0.000112323, 4.83172e-07, 0.999999, -0.00169419, -0.000112323, 0.00169419, 0.999999, 0.294556, -0.0425414, -7.00855e-05)
 shape = SubResource("BoxShape3D_6b7at")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" unique_id=621461731]
 transform = Transform3D(1, -2.91897e-07, 0.000112323, 4.83172e-07, 0.999999, -0.00169419, -0.000112323, 0.00169419, 0.999999, -0.475382, 0.0234535, -1.42079)
 shape = SubResource("BoxShape3D_ii5sp")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=281706709]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.491917, 0.996007, 0.347473)
 shape = SubResource("BoxShape3D_5nwj7")
 
-[node name="InsertPos" type="Node3D" parent="."]
+[node name="InsertPos" type="Node3D" parent="." unique_id=1967224582]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00957781, 0.444708, 0.0671561)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=827612735]
 transform = Transform3D(0.384319, 0, 0, 0, 0.641568, 0.312613, 0, -0.329325, 0.60901, 0.768722, 0.580766, 0.227338)
 mesh = SubResource("QuadMesh_rofu7")
 
-[node name="InsertLimit" type="Timer" parent="."]
+[node name="InsertLimit" type="Timer" parent="." unique_id=83238377]
 wait_time = 0.2
 one_shot = true
 
-[node name="PlugPos" type="Node3D" parent="."]
+[node name="PlugPos" type="Node3D" parent="." unique_id=67963869]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.98878, 0.377588, -0.118122)
 
-[node name="ServeTimer" type="Timer" parent="."]
+[node name="ServeTimer" type="Timer" parent="." unique_id=1966172532]
 
-[node name="Battery_Hub" parent="." instance=ExtResource("2_vmy85")]
+[node name="Battery_Hub" parent="." unique_id=265983998 instance=ExtResource("2_vmy85")]
 transform = Transform3D(0.23098, 0, 0, 0, 0.23098, 0, 0, 0, 0.23098, 0.0190148, 0.537255, 1.57489)
 
-[node name="Socket" parent="." instance=ExtResource("3_jp1bg")]
+[node name="Socket" parent="." unique_id=580296354 instance=ExtResource("3_jp1bg")]
 transform = Transform3D(-6.22557e-09, 0, -0.142424, 0, 0.142424, 0, 0.142424, 0, -6.22557e-09, 1.42299, 0.397124, -0.110605)
 
-[node name="StatusLight" parent="." instance=ExtResource("4_hpqxn")]
+[node name="StatusLight" parent="." unique_id=1616969884 instance=ExtResource("4_hpqxn")]
 transform = Transform3D(0.246128, 0, 0, 0, 0.246128, 0, 0, 0, 0.246128, 0.788449, 1.00567, -0.226096)
 
-[node name="plugin" type="AudioStreamPlayer" parent="."]
+[node name="plugin" type="AudioStreamPlayer" parent="." unique_id=706541979]
 stream = ExtResource("5_0p6wx")
 volume_db = -15.0
 
-[node name="plugPlugin" type="AudioStreamPlayer" parent="."]
+[node name="plugPlugin" type="AudioStreamPlayer" parent="." unique_id=276161824]
 stream = ExtResource("6_2obf6")
 volume_db = -5.0
 
-[node name="Done" type="AudioStreamPlayer" parent="."]
+[node name="Done" type="AudioStreamPlayer" parent="." unique_id=2125446433]
 stream = ExtResource("7_i7qca")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

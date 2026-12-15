@@ -1,8 +1,8 @@
-[gd_scene load_steps=19 format=3 uid="uid://dcyxbaf7xr1tm"]
+[gd_scene format=3 uid="uid://dcyxbaf7xr1tm"]
 
-[ext_resource type="Script" path="res://Scripts/main.gd" id="1_i72wx"]
+[ext_resource type="Script" uid="uid://o3bbdv0tfms3" path="res://Scripts/main.gd" id="1_i72wx"]
 [ext_resource type="Theme" uid="uid://nf6rb8ma3t81" path="res://Assets/theme.tres" id="2_yn8vt"]
-[ext_resource type="Script" path="res://Scripts/ui.gd" id="3_uo7td"]
+[ext_resource type="Script" uid="uid://c0il3m1hcxsjj" path="res://Scripts/ui.gd" id="3_uo7td"]
 [ext_resource type="AudioStream" uid="uid://psq0j6aq0lj1" path="res://Sound/blip03.wav" id="5_efs3b"]
 [ext_resource type="Texture2D" uid="uid://8pw7vb0fyw5w" path="res://Assets/wife_profile.jpeg" id="5_mmobc"]
 [ext_resource type="AudioStream" uid="uid://r430t7ldpp6j" path="res://Sound/stinger01.wav" id="6_j3ui6"]
@@ -127,9 +127,9 @@ tracks/2/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_yf3fg"]
 _data = {
-"RESET": SubResource("Animation_g5nge"),
-"dialog_in": SubResource("Animation_gs74b"),
-"dialog_out": SubResource("Animation_vcoau")
+&"RESET": SubResource("Animation_g5nge"),
+&"dialog_in": SubResource("Animation_gs74b"),
+&"dialog_out": SubResource("Animation_vcoau")
 }
 
 [sub_resource type="Animation" id="Animation_ttihn"]
@@ -285,8 +285,8 @@ tracks/5/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_g8rl2"]
 _data = {
-"RESET": SubResource("Animation_ttihn"),
-"lose_in": SubResource("Animation_j5qqo")
+&"RESET": SubResource("Animation_ttihn"),
+&"lose_in": SubResource("Animation_j5qqo")
 }
 
 [sub_resource type="Animation" id="Animation_ownar"]
@@ -336,16 +336,16 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_vg7dn"]
 _data = {
-"FadeIn": SubResource("Animation_ownar"),
-"FadeOut": SubResource("Animation_q2541"),
-"RESET": SubResource("Animation_0cirh")
+&"FadeIn": SubResource("Animation_ownar"),
+&"FadeOut": SubResource("Animation_q2541"),
+&"RESET": SubResource("Animation_0cirh")
 }
 
-[node name="Game" type="Node3D"]
+[node name="Game" type="Node3D" unique_id=957175094]
 process_mode = 3
 script = ExtResource("1_i72wx")
 
-[node name="UI" type="Control" parent="."]
+[node name="UI" type="Control" parent="." unique_id=1935584082]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -356,7 +356,7 @@ mouse_filter = 1
 theme = ExtResource("2_yn8vt")
 script = ExtResource("3_uo7td")
 
-[node name="Prompts" type="VBoxContainer" parent="UI"]
+[node name="Prompts" type="VBoxContainer" parent="UI" unique_id=1505731377]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -372,7 +372,7 @@ grow_vertical = 0
 theme_override_constants/separation = 80
 alignment = 2
 
-[node name="Hints" type="VBoxContainer" parent="UI"]
+[node name="Hints" type="VBoxContainer" parent="UI" unique_id=1952938354]
 layout_mode = 1
 offset_left = 32.0
 offset_top = 32.0
@@ -380,26 +380,20 @@ offset_right = 563.0
 offset_bottom = 563.0
 theme_override_constants/separation = 250
 
-[node name="DialogTimer" type="Timer" parent="UI"]
+[node name="DialogTimer" type="Timer" parent="UI" unique_id=1409673203]
 wait_time = 5.0
 one_shot = true
 
-[node name="DialogAnim" type="AnimationPlayer" parent="UI"]
-libraries = {
-"": SubResource("AnimationLibrary_yf3fg")
-}
+[node name="DialogAnim" type="AnimationPlayer" parent="UI" unique_id=791376288]
+libraries/ = SubResource("AnimationLibrary_yf3fg")
 
-[node name="LoseAnim" type="AnimationPlayer" parent="UI"]
-libraries = {
-"": SubResource("AnimationLibrary_g8rl2")
-}
+[node name="LoseAnim" type="AnimationPlayer" parent="UI" unique_id=460098033]
+libraries/ = SubResource("AnimationLibrary_g8rl2")
 
-[node name="FadeAnim" type="AnimationPlayer" parent="UI"]
-libraries = {
-"": SubResource("AnimationLibrary_vg7dn")
-}
+[node name="FadeAnim" type="AnimationPlayer" parent="UI" unique_id=1639154970]
+libraries/ = SubResource("AnimationLibrary_vg7dn")
 
-[node name="Fade" type="ColorRect" parent="UI"]
+[node name="Fade" type="ColorRect" parent="UI" unique_id=948187938]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -409,7 +403,7 @@ grow_vertical = 2
 color = Color(0, 0, 0, 0)
 metadata/_edit_lock_ = true
 
-[node name="SpecialText" type="Label" parent="UI"]
+[node name="SpecialText" type="Label" parent="UI" unique_id=868553689]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
@@ -426,13 +420,13 @@ vertical_alignment = 1
 uppercase = true
 metadata/_edit_lock_ = true
 
-[node name="SpecialTimer" type="Timer" parent="UI"]
+[node name="SpecialTimer" type="Timer" parent="UI" unique_id=1467449024]
 one_shot = true
 
-[node name="SpecialTimerEnd" type="Timer" parent="UI"]
+[node name="SpecialTimerEnd" type="Timer" parent="UI" unique_id=2102892755]
 one_shot = true
 
-[node name="Pause" type="ColorRect" parent="UI"]
+[node name="Pause" type="ColorRect" parent="UI" unique_id=1901328131]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -441,7 +435,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.866667)
 
-[node name="paused" type="Label" parent="UI/Pause"]
+[node name="paused" type="Label" parent="UI/Pause" unique_id=851813103]
 layout_mode = 1
 offset_left = 120.0
 offset_top = 90.0
@@ -453,7 +447,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="Resume" type="Button" parent="UI/Pause"]
+[node name="Resume" type="Button" parent="UI/Pause" unique_id=1496286271]
 layout_mode = 0
 offset_left = 130.0
 offset_top = 314.0
@@ -462,7 +456,7 @@ offset_bottom = 412.0
 theme_override_font_sizes/font_size = 40
 text = "Resume"
 
-[node name="Restart" type="Button" parent="UI/Pause"]
+[node name="Restart" type="Button" parent="UI/Pause" unique_id=1030602462]
 layout_mode = 0
 offset_left = 130.0
 offset_top = 437.0
@@ -471,7 +465,7 @@ offset_bottom = 535.0
 theme_override_font_sizes/font_size = 40
 text = "Restart"
 
-[node name="Quit" type="Button" parent="UI/Pause"]
+[node name="Quit" type="Button" parent="UI/Pause" unique_id=164948075]
 layout_mode = 0
 offset_left = 130.0
 offset_top = 683.0
@@ -480,7 +474,7 @@ offset_bottom = 781.0
 theme_override_font_sizes/font_size = 40
 text = "Quit"
 
-[node name="Return" type="Button" parent="UI/Pause"]
+[node name="Return" type="Button" parent="UI/Pause" unique_id=1427436047]
 layout_mode = 0
 offset_left = 130.0
 offset_top = 559.0
@@ -489,7 +483,7 @@ offset_bottom = 657.0
 theme_override_font_sizes/font_size = 40
 text = "Return to Title"
 
-[node name="OptionButton" type="OptionButton" parent="UI/Pause"]
+[node name="OptionButton" type="OptionButton" parent="UI/Pause" unique_id=459041436]
 layout_mode = 0
 offset_left = 661.0
 offset_top = 351.0
@@ -499,12 +493,13 @@ theme_override_font_sizes/font_size = 40
 selected = 1
 item_count = 3
 popup/item_0/text = "Easy"
+popup/item_0/id = 0
 popup/item_1/text = "Normal"
 popup/item_1/id = 1
 popup/item_2/text = "Goblins are real"
 popup/item_2/id = 2
 
-[node name="Label" type="Label" parent="UI/Pause"]
+[node name="Label" type="Label" parent="UI/Pause" unique_id=1299231300]
 layout_mode = 0
 offset_left = 662.0
 offset_top = 317.0
@@ -513,7 +508,7 @@ offset_bottom = 342.0
 theme_override_font_sizes/font_size = 20
 text = "Difficulty"
 
-[node name="LoseBG" type="ColorRect" parent="UI"]
+[node name="LoseBG" type="ColorRect" parent="UI" unique_id=502052457]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 15
@@ -525,7 +520,7 @@ mouse_filter = 2
 color = Color(0.177495, 0.177495, 0.177495, 1)
 metadata/_edit_lock_ = true
 
-[node name="LabelShadow" type="Label" parent="UI/LoseBG"]
+[node name="LabelShadow" type="Label" parent="UI/LoseBG" unique_id=299500576]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -544,7 +539,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="Label" type="Label" parent="UI/LoseBG"]
+[node name="Label" type="Label" parent="UI/LoseBG" unique_id=2058747468]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -562,7 +557,7 @@ text = "You Lose"
 horizontal_alignment = 1
 uppercase = true
 
-[node name="Button" type="Button" parent="UI/LoseBG"]
+[node name="Button" type="Button" parent="UI/LoseBG" unique_id=973992412]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -579,7 +574,7 @@ theme_override_font_sizes/font_size = 35
 disabled = true
 text = "Try Again"
 
-[node name="dialog" type="ColorRect" parent="UI"]
+[node name="dialog" type="ColorRect" parent="UI" unique_id=1814556234]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -594,7 +589,7 @@ grow_horizontal = 2
 grow_vertical = 0
 color = Color(0, 0, 0, 1)
 
-[node name="WifeProfile" type="TextureRect" parent="UI"]
+[node name="WifeProfile" type="TextureRect" parent="UI" unique_id=227636564]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -610,7 +605,7 @@ grow_vertical = 0
 scale = Vector2(0.223339, 0.223339)
 texture = ExtResource("5_mmobc")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="UI"]
+[node name="RichTextLabel" type="RichTextLabel" parent="UI" unique_id=1627032542]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -627,23 +622,23 @@ theme_override_font_sizes/normal_font_size = 30
 text = "Sample Text from your wife. Sample Text from your wife. Sample Text from your wife. Sample Text from your wife. Sample Text from your wife."
 scroll_active = false
 
-[node name="HintTimer" type="Timer" parent="UI"]
+[node name="HintTimer" type="Timer" parent="UI" unique_id=295731551]
 
-[node name="hint" type="AudioStreamPlayer" parent="UI"]
+[node name="hint" type="AudioStreamPlayer" parent="UI" unique_id=1475297422]
 stream = ExtResource("5_efs3b")
 
-[node name="SpecialDialog" type="AudioStreamPlayer" parent="UI"]
+[node name="SpecialDialog" type="AudioStreamPlayer" parent="UI" unique_id=676653441]
 stream = ExtResource("6_j3ui6")
 volume_db = -10.0
 
-[node name="Lose" type="AudioStreamPlayer" parent="UI"]
+[node name="Lose" type="AudioStreamPlayer" parent="UI" unique_id=1845013990]
 stream = ExtResource("7_auw2u")
 volume_db = -20.0
 
-[node name="Scene" type="Node3D" parent="."]
+[node name="Scene" type="Node3D" parent="." unique_id=1833685358]
 process_mode = 1
 
-[node name="Music" type="AudioStreamPlayer" parent="."]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=570459011]
 volume_db = -15.0
 
 [connection signal="timeout" from="UI/DialogTimer" to="UI" method="_on_dialog_timer_timeout"]

@@ -1,6 +1,6 @@
-[gd_scene load_steps=137 format=3 uid="uid://dqjf7xe6278u7"]
+[gd_scene format=3 uid="uid://dqjf7xe6278u7"]
 
-[ext_resource type="Script" path="res://Entities/player.gd" id="1_66pwa"]
+[ext_resource type="Script" uid="uid://ctkq4guqsgrnj" path="res://Entities/player.gd" id="1_66pwa"]
 [ext_resource type="Material" uid="uid://demvvkrlb5k7r" path="res://Materials/blue.tres" id="2_86vdo"]
 [ext_resource type="Texture2D" uid="uid://kuemtwolk26n" path="res://Assets/vignette.svg" id="3_ykelu"]
 [ext_resource type="Texture2D" uid="uid://dxneqvu17cn53" path="res://Assets/Animations/Guy_CarryCycle/0001.png" id="4_xoh5u"]
@@ -187,9 +187,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xuw3q"]
 _data = {
-"FadeIn": SubResource("Animation_fruxx"),
-"FadeOut": SubResource("Animation_m3tbw"),
-"RESET": SubResource("Animation_oyfnk")
+&"FadeIn": SubResource("Animation_fruxx"),
+&"FadeOut": SubResource("Animation_m3tbw"),
+&"RESET": SubResource("Animation_oyfnk")
 }
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ogb0w"]
@@ -297,7 +297,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("37_jyo72")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Carry",
 "speed": 48.0
 }, {
@@ -305,7 +305,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("38_ymfei")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Dead",
 "speed": 5.0
 }, {
@@ -373,7 +373,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("38_ymfei")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Death",
 "speed": 24.0
 }, {
@@ -381,7 +381,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("38_1cron")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Idle",
 "speed": 12.0
 }, {
@@ -488,7 +488,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("71_tatww")
 }],
-"loop": true,
+"loop": 1,
 "name": &"IdleLook",
 "speed": 12.0
 }, {
@@ -496,7 +496,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("70_vmo0d")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Jump",
 "speed": 5.0
 }, {
@@ -504,7 +504,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("36_2o267")
 }],
-"loop": true,
+"loop": 1,
 "name": &"JumpCarry",
 "speed": 5.0
 }, {
@@ -611,42 +611,42 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("71_64ruq")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Run",
 "speed": 48.0
 }]
 
-[node name="Player" type="CharacterBody3D" groups=["Player"]]
+[node name="Player" type="CharacterBody3D" unique_id=40250008 groups=["Player"]]
 collision_layer = 4
 script = ExtResource("1_66pwa")
 
-[node name="PickupField" type="Area3D" parent="."]
+[node name="PickupField" type="Area3D" parent="." unique_id=49353126]
 collision_layer = 0
 collision_mask = 10
 monitorable = false
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PickupField"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PickupField" unique_id=1114791909]
 shape = SubResource("SphereShape3D_u54bi")
 
-[node name="PickupPos" type="Node3D" parent="."]
+[node name="PickupPos" type="Node3D" parent="." unique_id=764933208]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.835519, 0)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=284531145]
 visible = false
 layers = 2
 mesh = SubResource("BoxMesh_ki6ae")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1853423153]
 shape = SubResource("CapsuleShape3D_g46gr")
 
-[node name="PickupTimer" type="Timer" parent="."]
+[node name="PickupTimer" type="Timer" parent="." unique_id=1761574023]
 wait_time = 0.1
 one_shot = true
 
-[node name="RegenTimer" type="Timer" parent="."]
+[node name="RegenTimer" type="Timer" parent="." unique_id=1396282397]
 wait_time = 4.0
 
-[node name="Control" type="Control" parent="."]
+[node name="Control" type="Control" parent="." unique_id=1339504997]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -655,7 +655,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Vignette" type="TextureRect" parent="Control"]
+[node name="Vignette" type="TextureRect" parent="Control" unique_id=1276828473]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 15
@@ -666,28 +666,26 @@ grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("3_ykelu")
 
-[node name="Label" type="Label" parent="Control"]
+[node name="Label" type="Label" parent="Control" unique_id=1013222635]
 visible = false
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 23.0
 text = "Health"
 
-[node name="VigAnim" type="AnimationPlayer" parent="Control"]
-libraries = {
-"": SubResource("AnimationLibrary_xuw3q")
-}
+[node name="VigAnim" type="AnimationPlayer" parent="Control" unique_id=951332812]
+libraries/ = SubResource("AnimationLibrary_xuw3q")
 
-[node name="OmniLight3D" type="OmniLight3D" parent="."]
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1927094714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00344831, 0.158228, 0.653618)
 light_energy = 0.1
 light_specular = 0.0
 light_cull_mask = 4294967293
 
-[node name="AudioListener3D" type="AudioListener3D" parent="."]
+[node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=740250589]
 current = true
 
-[node name="Anim" type="AnimatedSprite3D" parent="."]
+[node name="Anim" type="AnimatedSprite3D" parent="." unique_id=279794690]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.082428, 0)
 pixel_size = 0.0015
 billboard = 1
@@ -696,15 +694,15 @@ alpha_cut = 1
 sprite_frames = SubResource("SpriteFrames_ogb0w")
 animation = &"Dead"
 
-[node name="IdleTimer" type="Timer" parent="."]
+[node name="IdleTimer" type="Timer" parent="." unique_id=796384758]
 wait_time = 5.0
 one_shot = true
 
-[node name="walk" type="AudioStreamPlayer" parent="."]
+[node name="walk" type="AudioStreamPlayer" parent="." unique_id=206006689]
 stream = ExtResource("106_0lu6i")
 volume_db = -10.0
 
-[node name="Pickup" type="AudioStreamPlayer" parent="."]
+[node name="Pickup" type="AudioStreamPlayer" parent="." unique_id=1684213958]
 stream = ExtResource("107_wjab3")
 
 [connection signal="area_entered" from="PickupField" to="." method="_on_pickup_field_area_entered"]

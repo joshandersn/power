@@ -1,7 +1,7 @@
-[gd_scene load_steps=6 format=3 uid="uid://bikefj2032jwl"]
+[gd_scene format=3 uid="uid://bikefj2032jwl"]
 
 [ext_resource type="PackedScene" uid="uid://b82f0s5eg7gxa" path="res://Assets/CinderBlock.glb" id="1_hyema"]
-[ext_resource type="Script" path="res://Items/cinderblock.gd" id="1_ktif2"]
+[ext_resource type="Script" uid="uid://d28p43jlkcbyd" path="res://Items/cinderblock.gd" id="1_ktif2"]
 [ext_resource type="AudioStream" uid="uid://dirjce6573645" path="res://Sound/hit02.wav" id="3_ny20l"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7vq06"]
@@ -11,28 +11,28 @@ size = Vector3(1, 0.496704, 0.486328)
 radius = 0.723954
 height = 1.86603
 
-[node name="Cinderblock" type="RigidBody3D"]
+[node name="Cinderblock" type="RigidBody3D" unique_id=1596572301]
 collision_layer = 2
 collision_mask = 3
 contact_monitor = true
 max_contacts_reported = 1
 script = ExtResource("1_ktif2")
 
-[node name="CinderBlock" parent="." instance=ExtResource("1_hyema")]
+[node name="CinderBlock" parent="." unique_id=1903136242 instance=ExtResource("1_hyema")]
 transform = Transform3D(0.190241, 0, 0, 0, 0.190241, 0, 0, 0, 0.190241, 0, 0, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2130147437]
 shape = SubResource("BoxShape3D_7vq06")
 
-[node name="Hitbox" type="Area3D" parent="."]
+[node name="Hitbox" type="Area3D" parent="." unique_id=1461593700]
 collision_layer = 4
 collision_mask = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" unique_id=1903868522]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_bjrwf")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=534217447]
 stream = ExtResource("3_ny20l")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

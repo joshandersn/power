@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://ci612bgc6r3x1"]
+[gd_scene format=3 uid="uid://ci612bgc6r3x1"]
 
 [ext_resource type="Material" uid="uid://cq6382qqjdv1h" path="res://Materials/grass.tres" id="1_4y2rm"]
 
@@ -9,10 +9,10 @@ size = Vector3(10, 0.5, 10)
 [sub_resource type="BoxShape3D" id="BoxShape3D_vy8tu"]
 size = Vector3(10, 0.5, 10)
 
-[node name="Floor" type="StaticBody3D"]
+[node name="Floor" type="StaticBody3D" unique_id=1266819694]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1231081794]
 mesh = SubResource("BoxMesh_ynpri")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=687892554]
 shape = SubResource("BoxShape3D_vy8tu")

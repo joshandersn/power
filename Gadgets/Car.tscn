@@ -1,6 +1,6 @@
-[gd_scene load_steps=12 format=3 uid="uid://hsyxg1ydgpg0"]
+[gd_scene format=3 uid="uid://hsyxg1ydgpg0"]
 
-[ext_resource type="Script" path="res://Gadgets/car.gd" id="1_hqwy1"]
+[ext_resource type="Script" uid="uid://dn25cog74hl45" path="res://Gadgets/car.gd" id="1_hqwy1"]
 [ext_resource type="PackedScene" uid="uid://wdnaiylei4nk" path="res://Assets/Car.glb" id="2_m37o7"]
 [ext_resource type="Theme" uid="uid://nf6rb8ma3t81" path="res://Assets/theme.tres" id="3_0v6jv"]
 [ext_resource type="Texture2D" uid="uid://e27jsu85l8o6" path="res://Assets/blur.png" id="4_7nmuo"]
@@ -120,12 +120,12 @@ tracks/1/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_y18rp"]
 _data = {
-"RESET": SubResource("Animation_n0eit"),
-"damage": SubResource("Animation_rmjd6"),
-"destroy": SubResource("Animation_dt0i5")
+&"RESET": SubResource("Animation_n0eit"),
+&"damage": SubResource("Animation_rmjd6"),
+&"destroy": SubResource("Animation_dt0i5")
 }
 
-[node name="Car" type="RigidBody3D" groups=["Defence"]]
+[node name="Car" type="RigidBody3D" unique_id=1507348989 groups=["Defence"]]
 process_mode = 3
 collision_layer = 7
 collision_mask = 7
@@ -133,19 +133,19 @@ freeze = true
 script = ExtResource("1_hqwy1")
 lose_message = "Oh no honey They destroyed the car!"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=49477284]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.573129, -0.00732422)
 shape = SubResource("CapsuleShape3D_6eehn")
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=643097567]
 process_mode = 3
 wait_time = 3.0
 one_shot = true
 
-[node name="Car2" parent="." instance=ExtResource("2_m37o7")]
+[node name="Car2" parent="." unique_id=73261458 instance=ExtResource("2_m37o7")]
 transform = Transform3D(0.570705, 0, 0, 0, 0.570705, 0, 0, 0, 0.570705, 0.00307283, 0.48199, 1.48966)
 
-[node name="CarUI" type="Control" parent="."]
+[node name="CarUI" type="Control" parent="." unique_id=207750563]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -155,7 +155,7 @@ grow_vertical = 2
 mouse_filter = 2
 theme = ExtResource("3_0v6jv")
 
-[node name="TextureRect" type="TextureRect" parent="CarUI"]
+[node name="TextureRect" type="TextureRect" parent="CarUI" unique_id=534885289]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 5
@@ -169,7 +169,7 @@ grow_horizontal = 2
 texture = ExtResource("4_7nmuo")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="CarUI"]
+[node name="Label" type="Label" parent="CarUI" unique_id=1076103232]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -185,7 +185,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="ProgressBar" type="ProgressBar" parent="CarUI"]
+[node name="ProgressBar" type="ProgressBar" parent="CarUI" unique_id=492391979]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -199,12 +199,10 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_t50qo")
 value = 27.86
 show_percentage = false
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="CarUI"]
-libraries = {
-"": SubResource("AnimationLibrary_y18rp")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CarUI" unique_id=1939930871]
+libraries/ = SubResource("AnimationLibrary_y18rp")
 
-[node name="hit" type="AudioStreamPlayer3D" parent="."]
+[node name="hit" type="AudioStreamPlayer3D" parent="." unique_id=759923112]
 stream = ExtResource("5_pmgm1")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

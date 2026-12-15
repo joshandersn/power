@@ -1,27 +1,27 @@
-[gd_scene load_steps=5 format=3 uid="uid://c8rubgifvu7ns"]
+[gd_scene format=3 uid="uid://c8rubgifvu7ns"]
 
-[ext_resource type="Script" path="res://Gadgets/cable.gd" id="1_g6xrb"]
+[ext_resource type="Script" uid="uid://lsjuxntn3xr3" path="res://Gadgets/cable.gd" id="1_g6xrb"]
 [ext_resource type="PackedScene" uid="uid://cmi0lslwaq7nx" path="res://Items/PlugHead.tscn" id="2_7q6yv"]
 [ext_resource type="Material" uid="uid://kp277p7xaqno" path="res://black.tres" id="3_l4mos"]
 
 [sub_resource type="Curve3D" id="Curve3D_16dth"]
 
-[node name="Cable" type="Node3D" node_paths=PackedStringArray("cable_a", "cable_b")]
+[node name="Cable" type="Node3D" unique_id=2130986488 node_paths=PackedStringArray("cable_a", "cable_b")]
 script = ExtResource("1_g6xrb")
 line_radius = 0.05
 line_resolution = 6
 cable_a = NodePath("PlugHeadA")
 cable_b = NodePath("PlugHeadB")
 
-[node name="PlugHeadA" parent="." node_paths=PackedStringArray("other_plug") instance=ExtResource("2_7q6yv")]
+[node name="PlugHeadA" parent="." unique_id=1339949029 node_paths=PackedStringArray("other_plug") instance=ExtResource("2_7q6yv")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.463579, 0, 0.054888)
 other_plug = NodePath("../PlugHeadB")
 
-[node name="PlugHeadB" parent="." node_paths=PackedStringArray("other_plug") instance=ExtResource("2_7q6yv")]
+[node name="PlugHeadB" parent="." unique_id=1043693924 node_paths=PackedStringArray("other_plug") instance=ExtResource("2_7q6yv")]
 transform = Transform3D(-0.215366, 0, -0.976533, 0, 1, 0, 0.976533, 0, -0.215366, 0.527554, 0, 1.15909)
 other_plug = NodePath("../PlugHeadA")
 
-[node name="CSGPolygon3D" type="CSGPolygon3D" parent="."]
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="." unique_id=867767116]
 material_override = ExtResource("3_l4mos")
 polygon = PackedVector2Array(0, 0.05, 0.0433013, 0.025, 0.0433013, -0.025, 6.12323e-18, -0.05, -0.0433013, -0.025, -0.0433013, 0.025)
 mode = 2
@@ -30,11 +30,12 @@ path_interval_type = 0
 path_interval = 1.0
 path_simplify_angle = 0.0
 path_rotation = 2
+path_rotation_accurate = false
 path_local = true
 path_continuous_u = true
 path_u_distance = 1.0
 path_joined = false
 smooth_faces = true
 
-[node name="Path3D" type="Path3D" parent="."]
+[node name="Path3D" type="Path3D" parent="." unique_id=325641323]
 curve = SubResource("Curve3D_16dth")

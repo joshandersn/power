@@ -1,15 +1,15 @@
-[gd_scene load_steps=2 format=3 uid="uid://gb6v11hpxp6g"]
+[gd_scene format=3 uid="uid://gb6v11hpxp6g"]
 
-[ext_resource type="Script" path="res://Gadgets/camera.gd" id="1_uxyda"]
+[ext_resource type="Script" uid="uid://53xsv3bshfdt" path="res://Gadgets/camera.gd" id="1_uxyda"]
 
-[node name="Camera" type="Node3D"]
+[node name="Camera" type="Node3D" unique_id=388480111]
 process_mode = 3
 script = ExtResource("1_uxyda")
 
-[node name="Camera3D" type="Camera3D" parent="."]
+[node name="Camera3D" type="Camera3D" parent="." unique_id=797074445]
 transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 7, 7)
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=341173175]
 one_shot = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,6 +1,6 @@
-[gd_scene load_steps=6 format=3 uid="uid://bvnhgiueqxt8r"]
+[gd_scene format=3 uid="uid://bvnhgiueqxt8r"]
 
-[ext_resource type="Script" path="res://Gadgets/cone_light.gd" id="1_4te3e"]
+[ext_resource type="Script" uid="uid://cfcqkw0mahh3y" path="res://Gadgets/cone_light.gd" id="1_4te3e"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_w2mxh"]
 radius = 1.00866
@@ -14,35 +14,35 @@ radius = 0.516075
 [sub_resource type="SphereShape3D" id="SphereShape3D_41yks"]
 radius = 1.97178
 
-[node name="ConeLight" type="Area3D"]
+[node name="ConeLight" type="Area3D" unique_id=330719050]
 collision_layer = 4
 collision_mask = 4
 script = ExtResource("1_4te3e")
 
-[node name="SpotLight3D" type="SpotLight3D" parent="."]
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=57825944]
 light_energy = 10.0
 spot_range = 10.1049
 spot_angle = 67.345
 spot_angle_attenuation = 1.7411
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=739937914]
 transform = Transform3D(2.18199, 0, 0, 0, 2.18199, 0, 0, 0, 2.18199, 0, 0, -1.54344)
 shape = SubResource("SphereShape3D_w2mxh")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=1658036056]
 transform = Transform3D(2.18199, 0, 0, 0, 2.18199, 0, 0, 0, 2.18199, 0, 0, -5.84992)
 shape = SubResource("SphereShape3D_4xhmi")
 
-[node name="DeathZone" type="Area3D" parent="."]
+[node name="DeathZone" type="Area3D" parent="." unique_id=1684847665]
 transform = Transform3D(2.18199, 0, 0, 0, 2.18199, 0, 0, 0, 2.18199, 0, 0, -0.305878)
 collision_layer = 4
 collision_mask = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="DeathZone"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DeathZone" unique_id=1775229524]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.567171)
 shape = SubResource("SphereShape3D_2xgcb")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="DeathZone"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="DeathZone" unique_id=1333686020]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.54082)
 shape = SubResource("SphereShape3D_41yks")
 

@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cfoltqx27q4f5"]
+[gd_scene format=3 uid="uid://cfoltqx27q4f5"]
 
 [ext_resource type="PackedScene" uid="uid://bvnhgiueqxt8r" path="res://Gadgets/ConeLightLarge.tscn" id="1_81d8e"]
 [ext_resource type="PackedScene" uid="uid://k1ickyyg2uns" path="res://Assets/StreetLight2.glb" id="2_srvau"]
@@ -16,16 +16,16 @@ height = 0.815
 radial_segments = 4
 rings = 0
 
-[node name="StreetLight" type="Node3D"]
+[node name="StreetLight" type="Node3D" unique_id=1241017715]
 
-[node name="ConeLight" parent="." instance=ExtResource("1_81d8e")]
+[node name="ConeLight" parent="." unique_id=310296890 instance=ExtResource("1_81d8e")]
 transform = Transform3D(1, 0, 0, 0, -0.00455525, 0.99999, 0, -0.99999, -0.00455525, 0.104623, 5.42175, 0.254567)
 active = true
 light_color = Color(1, 1, 0.792157, 1)
 
-[node name="StreetLight2" parent="." instance=ExtResource("2_srvau")]
+[node name="StreetLight2" parent="." unique_id=722518727 instance=ExtResource("2_srvau")]
 transform = Transform3D(0.452899, 0, 0, 0, 0.452899, 0, 0, 0, 0.452899, -0.00157285, 0.938735, -0.0139984)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2028909681]
 transform = Transform3D(0.706259, -0.00770513, -0.707911, 0.0604219, 0.996949, 0.0494298, 0.70537, -0.0776835, 0.704569, 0.17047, 4.60389, 0.173181)
 mesh = SubResource("CylinderMesh_4tk1h")

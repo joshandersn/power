@@ -1,12 +1,12 @@
-[gd_scene load_steps=13 format=3 uid="uid://c3mq7l6rxqhmv"]
+[gd_scene format=3 uid="uid://c3mq7l6rxqhmv"]
 
 [ext_resource type="Theme" uid="uid://nf6rb8ma3t81" path="res://Assets/theme.tres" id="1_abd7n"]
-[ext_resource type="Script" path="res://Scenes/ending_cutscene.gd" id="1_tl6mm"]
+[ext_resource type="Script" uid="uid://dfk2tud6ftfgy" path="res://Scenes/ending_cutscene.gd" id="1_tl6mm"]
 [ext_resource type="Texture2D" uid="uid://br41xg71w7vnc" path="res://Assets/Stills/IMG_8190.jpg" id="3_g62so"]
 [ext_resource type="Texture2D" uid="uid://cs2k44kplryri" path="res://Assets/Stills/IMG_8200.jpg" id="4_7m77w"]
 [ext_resource type="Texture2D" uid="uid://cqtsrhq7xdgsp" path="res://Assets/Stills/IMG_8195.jpg" id="5_op5u1"]
 [ext_resource type="Texture2D" uid="uid://ot70pjp8y0h3" path="res://Assets/Stills/IMG_8194.jpg" id="6_xw2df"]
-[ext_resource type="VideoStream" path="res://Assets/hands.ogv" id="7_bgtt7"]
+[ext_resource type="VideoStream" uid="uid://cf0hcd7ssom1u" path="res://Assets/hands.ogv" id="7_bgtt7"]
 [ext_resource type="Texture2D" uid="uid://cfs6vinjoysbn" path="res://Assets/Stills/car.png" id="7_wiy44"]
 [ext_resource type="AudioStream" uid="uid://1je3b8dtal6s" path="res://Sound/soft ver 2.mp3" id="9_xyib0"]
 
@@ -336,11 +336,11 @@ tracks/17/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_m72jv"]
 _data = {
-"RESET": SubResource("Animation_dts0k"),
-"Slideshow": SubResource("Animation_a2s5n")
+&"RESET": SubResource("Animation_dts0k"),
+&"Slideshow": SubResource("Animation_a2s5n")
 }
 
-[node name="Ending Cutscene" type="Control"]
+[node name="Ending Cutscene" type="Control" unique_id=564600608]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -351,7 +351,7 @@ mouse_filter = 1
 theme = ExtResource("1_abd7n")
 script = ExtResource("1_tl6mm")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=639451602]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -365,22 +365,20 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
-[node name="01" type="TextureRect" parent="."]
+[node name="01" type="TextureRect" parent="." unique_id=805534728]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -222.0
-offset_top = -287.0
-offset_right = 33.0
-offset_bottom = 7.0
+offset_right = 255.0
+offset_bottom = 294.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("3_g62so")
 expand_mode = 5
 
-[node name="02" type="TextureRect" parent="."]
+[node name="02" type="TextureRect" parent="." unique_id=573963454]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 15
@@ -395,7 +393,7 @@ grow_vertical = 2
 texture = ExtResource("4_7m77w")
 expand_mode = 5
 
-[node name="03" type="TextureRect" parent="."]
+[node name="03" type="TextureRect" parent="." unique_id=1976382166]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 15
@@ -410,7 +408,7 @@ grow_vertical = 2
 texture = ExtResource("5_op5u1")
 expand_mode = 5
 
-[node name="04" type="TextureRect" parent="."]
+[node name="04" type="TextureRect" parent="." unique_id=1008796860]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 15
@@ -425,32 +423,30 @@ grow_vertical = 2
 texture = ExtResource("6_xw2df")
 expand_mode = 5
 
-[node name="05" type="TextureRect" parent="."]
+[node name="05" type="TextureRect" parent="." unique_id=1389765947]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -54.0
-offset_top = -373.0
-offset_right = 61.0
-offset_bottom = 72.0
+offset_left = -488.0
+offset_top = -778.0
+offset_right = 371.0
+offset_bottom = 225.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("7_wiy44")
 expand_mode = 1
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_m72jv")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=665376845]
+libraries/ = SubResource("AnimationLibrary_m72jv")
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=538599919]
 
-[node name="Music" type="AudioStreamPlayer" parent="."]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1099309307]
 volume_db = -10.0
 
-[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=615407404]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -460,7 +456,7 @@ grow_vertical = 2
 stream = ExtResource("7_bgtt7")
 expand = true
 
-[node name="Credits" type="RichTextLabel" parent="."]
+[node name="Credits" type="RichTextLabel" parent="." unique_id=448011505]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -481,7 +477,7 @@ text = "[center]Directed By
 fit_content = true
 scroll_active = false
 
-[node name="Button" type="Button" parent="."]
+[node name="Button" type="Button" parent="." unique_id=673514910]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -497,7 +493,7 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 20
 text = "Return to Title"
 
-[node name="Paused" type="Label" parent="."]
+[node name="Paused" type="Label" parent="." unique_id=1155533219]
 visible = false
 layout_mode = 1
 anchors_preset = 8

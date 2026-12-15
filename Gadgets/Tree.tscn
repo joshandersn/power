@@ -1,6 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://bw2n4uqf6yac"]
+[gd_scene format=3 uid="uid://bw2n4uqf6yac"]
 
-[ext_resource type="Script" path="res://Gadgets/tree.gd" id="1_3x0e4"]
+[ext_resource type="Script" uid="uid://dnsxmx2r7g3mo" path="res://Gadgets/tree.gd" id="1_3x0e4"]
 [ext_resource type="PackedScene" uid="uid://bubocg8cqx5l1" path="res://Assets/Tree.glb" id="2_l7d8d"]
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_jd3sm"]
@@ -8,29 +8,29 @@
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_rheks"]
 radius = 0.299569
 
-[node name="Tree" type="StaticBody3D"]
+[node name="Tree" type="StaticBody3D" unique_id=1871183524]
 script = ExtResource("1_3x0e4")
 
-[node name="Area3D" type="Area3D" parent="."]
+[node name="Area3D" type="Area3D" parent="." unique_id=198933923]
 collision_layer = 0
 collision_mask = 2
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=434002720]
 shape = SubResource("CylinderShape3D_jd3sm")
 
-[node name="Tree" parent="." instance=ExtResource("2_l7d8d")]
+[node name="Tree" parent="." unique_id=974277711 instance=ExtResource("2_l7d8d")]
 transform = Transform3D(0.292846, 0, 0, 0, 0.292846, 0, 0, 0, 0.292846, 0.0288891, -1.28286, 0.62329)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2061166775]
 shape = SubResource("CylinderShape3D_rheks")
 
-[node name="A" type="Node3D" parent="."]
+[node name="A" type="Node3D" parent="." unique_id=851543041]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.906935, 0.977477, 0.593969)
 
-[node name="B" type="Node3D" parent="."]
+[node name="B" type="Node3D" parent="." unique_id=1685666976]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.703509, 1.2995, -0.762173)
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1710832564]
 wait_time = 5.0
 
 [connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

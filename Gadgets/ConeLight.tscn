@@ -1,6 +1,6 @@
-[gd_scene load_steps=6 format=3 uid="uid://c4psucw2hky4q"]
+[gd_scene format=3 uid="uid://c4psucw2hky4q"]
 
-[ext_resource type="Script" path="res://Gadgets/cone_light.gd" id="1_3t8qb"]
+[ext_resource type="Script" uid="uid://cfcqkw0mahh3y" path="res://Gadgets/cone_light.gd" id="1_3t8qb"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_w2mxh"]
 radius = 1.00866
@@ -14,32 +14,32 @@ radius = 0.516075
 [sub_resource type="SphereShape3D" id="SphereShape3D_41yks"]
 radius = 1.97178
 
-[node name="ConeLight" type="Area3D"]
+[node name="ConeLight" type="Area3D" unique_id=729752663]
 collision_layer = 4
 collision_mask = 4
 script = ExtResource("1_3t8qb")
 
-[node name="SpotLight3D" type="SpotLight3D" parent="."]
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=502526612]
 spot_angle = 60.0
 spot_angle_attenuation = 1.7411
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2118276410]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.567171)
 shape = SubResource("SphereShape3D_w2mxh")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=842771518]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.54082)
 shape = SubResource("SphereShape3D_4xhmi")
 
-[node name="DeathZone" type="Area3D" parent="."]
+[node name="DeathZone" type="Area3D" parent="." unique_id=2117538639]
 collision_layer = 4
 collision_mask = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="DeathZone"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DeathZone" unique_id=1734162271]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.567171)
 shape = SubResource("SphereShape3D_2xgcb")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="DeathZone"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="DeathZone" unique_id=626990953]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.54082)
 shape = SubResource("SphereShape3D_41yks")
 

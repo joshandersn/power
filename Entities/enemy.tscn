@@ -1,6 +1,6 @@
-[gd_scene load_steps=109 format=3 uid="uid://b6r1g0axogd5i"]
+[gd_scene format=3 uid="uid://b6r1g0axogd5i"]
 
-[ext_resource type="Script" path="res://Entities/enemy.gd" id="1_tdvmb"]
+[ext_resource type="Script" uid="uid://ciglhoygfo1au" path="res://Entities/enemy.gd" id="1_tdvmb"]
 [ext_resource type="Texture2D" uid="uid://c4fdl2gu0wv7p" path="res://Assets/Animations/Goblin_Death/0115.png" id="2_064sg"]
 [ext_resource type="AudioStream" uid="uid://darqcf632ewj1" path="res://Sound/boing.wav" id="2_tt0yd"]
 [ext_resource type="Texture2D" uid="uid://busekulkid1nn" path="res://Assets/Animations/Goblin_Death/0116.png" id="3_0id3j"]
@@ -184,7 +184,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("26_s8fxw")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Die",
 "speed": 24.0
 }, {
@@ -258,7 +258,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("26_ox24e")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Idle",
 "speed": 24.0
 }, {
@@ -266,7 +266,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("74_lgj2y")
 }],
-"loop": true,
+"loop": 1,
 "name": &"OnGround",
 "speed": 5.0
 }, {
@@ -376,7 +376,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("61_8gmxy")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Run",
 "speed": 24.0
 }, {
@@ -429,7 +429,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("75_72djl")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Stun",
 "speed": 24.0
 }]
@@ -448,20 +448,20 @@ height = 1.0
 [sub_resource type="SphereShape3D" id="SphereShape3D_2lt1e"]
 radius = 1.0
 
-[node name="Enemy" type="CharacterBody3D" groups=["Enemy"]]
+[node name="Enemy" type="CharacterBody3D" unique_id=618090671 groups=["Enemy"]]
 collision_layer = 20
 collision_mask = 21
 script = ExtResource("1_tdvmb")
 
-[node name="Detection" type="Area3D" parent="."]
+[node name="Detection" type="Area3D" parent="." unique_id=1107771254]
 collision_layer = 0
 collision_mask = 4
 monitorable = false
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Detection"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Detection" unique_id=708335695]
 shape = SubResource("SphereShape3D_u54bi")
 
-[node name="Anim" type="AnimatedSprite3D" parent="."]
+[node name="Anim" type="AnimatedSprite3D" parent="." unique_id=1489740382]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.082428, 0)
 pixel_size = 0.0015
 billboard = 1
@@ -471,36 +471,36 @@ sprite_frames = SubResource("SpriteFrames_hc0eb")
 animation = &"Die"
 frame_progress = 0.331428
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=972855767]
 visible = false
 mesh = SubResource("BoxMesh_oplhu")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1552426225]
 shape = SubResource("CapsuleShape3D_e5uxp")
 
-[node name="FearTimer" type="Timer" parent="."]
+[node name="FearTimer" type="Timer" parent="." unique_id=1118326402]
 one_shot = true
 
-[node name="HesitateTimer" type="Timer" parent="."]
+[node name="HesitateTimer" type="Timer" parent="." unique_id=335501797]
 one_shot = true
 
-[node name="Hitbox" type="Area3D" parent="."]
+[node name="Hitbox" type="Area3D" parent="." unique_id=1316915562]
 collision_layer = 0
 collision_mask = 6
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Hitbox" unique_id=575688817]
 shape = SubResource("SphereShape3D_2lt1e")
 
-[node name="HitTimer" type="Timer" parent="."]
+[node name="HitTimer" type="Timer" parent="." unique_id=2042087815]
 
-[node name="StunTime" type="Timer" parent="."]
+[node name="StunTime" type="Timer" parent="." unique_id=772115586]
 wait_time = 10.0
 one_shot = true
 
-[node name="hit" type="AudioStreamPlayer3D" parent="."]
+[node name="hit" type="AudioStreamPlayer3D" parent="." unique_id=596372534]
 stream = ExtResource("2_tt0yd")
 
-[node name="die" type="AudioStreamPlayer3D" parent="."]
+[node name="die" type="AudioStreamPlayer3D" parent="." unique_id=1742225063]
 stream = ExtResource("3_6s357")
 volume_db = -15.0
 

@@ -1,16 +1,16 @@
-[gd_scene load_steps=3 format=3 uid="uid://cn2y8amb3kwd4"]
+[gd_scene format=3 uid="uid://cn2y8amb3kwd4"]
 
-[ext_resource type="Script" path="res://Gadgets/trigger.gd" id="1_8w2gj"]
+[ext_resource type="Script" uid="uid://dhc7l1cdbn26i" path="res://Gadgets/trigger.gd" id="1_8w2gj"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_e30q1"]
 
-[node name="Trigger" type="Area3D"]
+[node name="Trigger" type="Area3D" unique_id=1033056181]
 collision_layer = 0
 collision_mask = 4
 monitorable = false
 script = ExtResource("1_8w2gj")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1996625706]
 shape = SubResource("BoxShape3D_e30q1")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

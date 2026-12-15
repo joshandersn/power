@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://bkyp1882v2dpj"]
+[gd_scene format=3 uid="uid://bkyp1882v2dpj"]
 
 [ext_resource type="PackedScene" uid="uid://bm3a26xqvmt7q" path="res://Assets/Barrel.glb" id="1_kbwqn"]
 
@@ -6,11 +6,11 @@
 height = 1.33803
 radius = 0.576956
 
-[node name="Barrel" type="StaticBody3D"]
+[node name="Barrel" type="StaticBody3D" unique_id=1800978149]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1405733725]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.698735, 0)
 shape = SubResource("CylinderShape3D_xqr26")
 
-[node name="Barrel" parent="." instance=ExtResource("1_kbwqn")]
+[node name="Barrel" parent="." unique_id=630950674 instance=ExtResource("1_kbwqn")]
 transform = Transform3D(0.520191, 0, 0, 0, 0.520191, 0, 0, 0, 0.520191, 0.00792921, 0.547581, -0.0101974)

@@ -1,6 +1,6 @@
-[gd_scene load_steps=9 format=4 uid="uid://dhmi7bckyg0k2"]
+[gd_scene format=4 uid="uid://dhmi7bckyg0k2"]
 
-[ext_resource type="Script" path="res://Gadgets/super_light.gd" id="1_04jbq"]
+[ext_resource type="Script" uid="uid://bqv35noiwh0sk" path="res://Gadgets/super_light.gd" id="1_04jbq"]
 [ext_resource type="PackedScene" uid="uid://v11m0chwc7jk" path="res://Assets/SuperLight.glb" id="3_u73d8"]
 [ext_resource type="Material" uid="uid://b4tbbi7ewv630" path="res://Materials/lightbulbLIT.tres" id="4_yh3sf"]
 
@@ -76,34 +76,34 @@ shadow_mesh = SubResource("ArrayMesh_j7cee")
 height = 2.14831
 radius = 1.1768
 
-[node name="SuperLight" type="Node3D" groups=["SuperLight"]]
+[node name="SuperLight" type="Node3D" unique_id=1387879495 groups=["SuperLight"]]
 script = ExtResource("1_04jbq")
 
-[node name="light" type="SpotLight3D" parent="."]
+[node name="light" type="SpotLight3D" parent="." unique_id=1822344420]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0.0743327, 0)
 light_color = Color(1, 1, 0.756863, 1)
 light_energy = 10.0
 spot_range = 23.1564
 spot_angle = 80.1562
 
-[node name="Area3D" type="Area3D" parent="."]
+[node name="Area3D" type="Area3D" parent="." unique_id=1509459325]
 collision_layer = 4
 collision_mask = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=574234537]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -9.22075, 0)
 shape = SubResource("BoxShape3D_u1j1u")
 
-[node name="SuperLight" parent="." instance=ExtResource("3_u73d8")]
+[node name="SuperLight" parent="." unique_id=45593250 instance=ExtResource("3_u73d8")]
 transform = Transform3D(0.3863, 0, 0, 0, 0.3863, 0, 0, 0, 0.3863, -0.0138792, -5.98492, -0.0608881)
 
-[node name="Lightmesh" type="MeshInstance3D" parent="."]
+[node name="Lightmesh" type="MeshInstance3D" parent="." unique_id=1936379096]
 transform = Transform3D(0.46341, 0, 0, 0, 0.463046, 0.0183469, 0, -0.0183469, 0.463046, -0.00614416, -4.5691, -0.109384)
 mesh = SubResource("ArrayMesh_x1rue")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=64557593]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=134177119]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5.61858, -0.348109)
 shape = SubResource("CylinderShape3D_i25yo")
 
