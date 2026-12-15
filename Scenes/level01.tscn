@@ -708,7 +708,7 @@ mesh = SubResource("ArrayMesh_1dsqs")
 transform = Transform3D(0.491132, 0, -0.871085, 0, 1, 0, 0.871085, 0, 0.491132, -32.6424, -0.213436, 11.4212)
 
 [node name="SmallShrub3" parent="." unique_id=271092928 instance=ExtResource("30_7vaq6")]
-transform = Transform3D(4.39263, 0, -3.26511, 0, 5.47322, 0, 3.26511, 0, 4.39263, -6.21125, 1.81937, -55.3176)
+transform = Transform3D(5.1183243, 0, -1.938788, 0, 5.47322, 0, 1.938788, 0, 5.1183243, -6.21125, 1.81937, -55.3176)
 
 [node name="SmallShrub5" parent="." unique_id=389732451 instance=ExtResource("30_7vaq6")]
 transform = Transform3D(3.0743, 0, -1.73489, 0, 3.53004, 0, 1.73489, 0, 3.0743, 43.7072, 1.24281, -3.17151)

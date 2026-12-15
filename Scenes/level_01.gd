@@ -5,7 +5,7 @@ extends Node3D
 func _ready() -> void:
 	Game.scan_level.emit()
 	Game.check_level_objective.connect(proceed_level)
-	Game.play_music.emit(load("res://Sound/overworld.mp3"))
+	Game.play_music.emit(load("res://Sound/overworld.mp3"), true)
 	
 	await get_tree().create_timer(5).timeout
 	Game.push_dialog.emit("Honey you've got to power up both BIG LIGHTS!")

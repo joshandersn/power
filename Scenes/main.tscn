@@ -640,6 +640,7 @@ scroll_active = false
 
 [node name="hint" type="AudioStreamPlayer" parent="UI" unique_id=1475297422]
 stream = ExtResource("5_efs3b")
+volume_db = 5.0
 
 [node name="SpecialDialog" type="AudioStreamPlayer" parent="UI" unique_id=676653441]
 stream = ExtResource("6_j3ui6")
