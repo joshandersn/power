@@ -508,6 +508,20 @@ offset_bottom = 342.0
 theme_override_font_sizes/font_size = 20
 text = "Difficulty"
 
+[node name="BoxContainer" type="BoxContainer" parent="UI/Pause" unique_id=992726611]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -790.0
+offset_top = -236.0
+offset_right = -104.0
+offset_bottom = 238.0
+grow_horizontal = 0
+grow_vertical = 2
+
 [node name="LoseBG" type="ColorRect" parent="UI" unique_id=502052457]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 1

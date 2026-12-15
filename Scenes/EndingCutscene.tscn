@@ -85,6 +85,18 @@ tracks/5/keys = {
 "update": 0,
 "values": [Vector2(2779, 2083)]
 }
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VideoStreamPlayer:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_a2s5n"]
 resource_name = "Slideshow"
@@ -333,6 +345,18 @@ tracks/17/keys = {
 "update": 0,
 "values": [Vector2(2639, 1978), Vector2(2035, 1525)]
 }
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("VideoStreamPlayer:modulate")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(26.433332, 27.4, 28.233334, 29.266666),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_m72jv"]
 _data = {
@@ -384,10 +408,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -222.0
-offset_top = -287.0
-offset_right = 33.0
-offset_bottom = 263.454
+offset_right = 255.0
+offset_bottom = 550.45386
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("4_7m77w")
@@ -399,10 +421,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -222.0
-offset_top = -287.0
-offset_right = 33.0
-offset_bottom = 152.221
+offset_right = 255.0
+offset_bottom = 439.22107
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("5_op5u1")
@@ -414,10 +434,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -222.0
-offset_top = -287.0
-offset_right = 33.0
-offset_bottom = 152.221
+offset_right = 255.0
+offset_bottom = 439.2212
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("6_xw2df")
@@ -429,10 +447,10 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -488.0
-offset_top = -778.0
-offset_right = 371.0
-offset_bottom = 225.0
+offset_left = -186.0
+offset_top = -551.5
+offset_right = 673.0
+offset_bottom = 451.5
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("7_wiy44")
@@ -457,6 +475,7 @@ stream = ExtResource("7_bgtt7")
 expand = true
 
 [node name="Credits" type="RichTextLabel" parent="." unique_id=448011505]
+modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -478,6 +497,7 @@ fit_content = true
 scroll_active = false
 
 [node name="Button" type="Button" parent="." unique_id=673514910]
+modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
